@@ -1,0 +1,10 @@
+# Create requirements.txt file
+echo "fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+psycopg2-binary
+bcrypt" > requirements.txt
